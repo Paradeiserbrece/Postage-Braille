@@ -30,9 +30,9 @@ namespace Braille
 
         public enum OutputType
         {
-            Both,
-            Speak,
-            Braille,
+            Both = 0,
+            Speak = 1,
+            Braille = 2,
         }
 
         private void Awake()

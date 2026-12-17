@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using Braille;
 using Data;
 using Settings;
 using UnityEngine;
@@ -70,6 +71,8 @@ namespace UI
         {
             var focusableUnit = Instantiate(packagePrefab, packageListObject.transform)
                 .GetComponentInChildren<FocusableLetterUnit>();
+
+            focusableUnit.assistiveOutputType = AssistiveOutput.OutputType.Both;
             
             focusableUnit.text =
                     $"Einheit: {letterUnit.UnitIndex}, " +

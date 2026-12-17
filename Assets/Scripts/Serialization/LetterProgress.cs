@@ -18,6 +18,10 @@ namespace Serialization
     {
         public int attempts;
         public int successes;
+        public int wordSuccesses;
+        public int charSuccesses;
+        public int wordAttempts;
+        public int charAttempts;
     }
 
     [Serializable]
