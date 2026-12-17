@@ -27,7 +27,6 @@ namespace Utility
         {
             yield return new WaitUntil(() => SettingsManager.Settings != null);
             border.color = SettingsManager.Settings.HighlightedColor;
-            assistiveOutputType = SettingsManager.Settings.StandardOutputType;
         }
 
         public virtual void Focus()

@@ -902,7 +902,7 @@ MonoBehaviour:
   text: Keine Auswahl
   border: {fileID: 1516932342}
   confirmText: Keine Auswahl
-  assistiveOutputType: 2
+  assistiveOutputType: 0
   _actionMapName: {fileID: 395606004}
 --- !u!1 &217568390
 GameObject:
@@ -12116,7 +12116,7 @@ MonoBehaviour:
   text: 
   border: {fileID: 6571844931358356618}
   confirmText: 
-  assistiveOutputType: 2
+  assistiveOutputType: 0
   image: {fileID: 0}
   iconImage: {fileID: 0}
   action:

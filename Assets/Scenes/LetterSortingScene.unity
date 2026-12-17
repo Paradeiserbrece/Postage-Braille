@@ -1310,7 +1310,7 @@ MonoBehaviour:
   text: Keine Auswahl
   border: {fileID: 1383434701}
   confirmText: Keine Auswahl
-  assistiveOutputType: 2
+  assistiveOutputType: 0
   _actionMapName: {fileID: 395606004}
 --- !u!1 &217568390
 GameObject:
@@ -6377,7 +6377,7 @@ MonoBehaviour:
   text: "Fortschritt l\xF6schen"
   border: {fileID: 6571844931358356618}
   confirmText: "Wirklich Fortschritt l\xF6schen?"
-  assistiveOutputType: 2
+  assistiveOutputType: 0
   defaultIcon: {fileID: 6725078603385953103}
   confirmIcon: {fileID: 934943678}
   confirmedText: "Fortschritt gel\xF6scht"

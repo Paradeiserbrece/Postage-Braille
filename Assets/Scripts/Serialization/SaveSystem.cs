@@ -19,7 +19,11 @@ namespace Serialization
                 save.progress.Add(new LetterUnitProgress
                 {
                     attempts = unit.attempts,
-                    successes = unit.successes
+                    successes = unit.successes,
+                    wordAttempts = unit.wordAttempts,
+                    wordSuccesses = unit.wordSuccesses,
+                    charAttempts = unit.characterAttempts,
+                    charSuccesses = unit.characterSuccesses,
                 });
             }
 
@@ -50,6 +54,15 @@ namespace Serialization
 
                 packages.Packages[save.currentLanguage][i].successes =
                     save.progress[i].successes;
+                
+                packages.Packages[save.currentLanguage][i].wordAttempts =
+                    save.progress[i].wordAttempts;
+                packages.Packages[save.currentLanguage][i].characterAttempts =
+                    save.progress[i].charAttempts;
+                packages.Packages[save.currentLanguage][i].characterSuccesses =
+                    save.progress[i].charSuccesses;
+                packages.Packages[save.currentLanguage][i].wordSuccesses =
+                    save.progress[i].wordSuccesses;
             }
         }
         
