@@ -55,7 +55,7 @@ namespace Braille
         /// <param name="parent">Parent transform the UITextObject should be a child of</param>
         /// <returns></returns>
         public GameObject ConvertTextToBraille(string s,
-            AssistiveOutput.OutputType outputType = AssistiveOutput.OutputType.Both,
+            AssistiveOutput.OutputType outputType,
             UITextObject.DisplayMode displayMode = UITextObject.DisplayMode.Braille, Transform parent = null)
         {
             var textObject = Instantiate(textObjectPrefab, parent ?? transform);

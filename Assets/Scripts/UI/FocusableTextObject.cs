@@ -8,7 +8,6 @@ namespace UI
 {
     public class FocusableTextObject : Focusable
     {
-        public AssistiveOutput.OutputType OutputType = AssistiveOutput.OutputType.Both;
         public TextMeshProUGUI tmpText;
         
         private string _displayTextOverride;

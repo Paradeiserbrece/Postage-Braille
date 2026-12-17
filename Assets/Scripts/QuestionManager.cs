@@ -143,6 +143,7 @@ public class QuestionManager : MonoBehaviour
             if (currentQuestionDirection == QuestionDirection.CharBrailleToLatin)
             {
                 braille = BrailleConverter.Instance.ConvertTextToBraille(correctAnswer,
+                        outputType: AssistiveOutput.OutputType.Braille,
                         parent: letterObject.wordbox.transform,
                         displayMode: UITextObject.DisplayMode.Braille)
                     .GetComponent<UITextObject>();
@@ -152,6 +153,7 @@ public class QuestionManager : MonoBehaviour
             {
                 braille = BrailleConverter.Instance.ConvertTextToBraille(correctAnswer,
                         parent: letterObject.wordbox.transform,
+                        outputType: AssistiveOutput.OutputType.Speak,
                         displayMode: UITextObject.DisplayMode.InkPrint)
                     .GetComponent<UITextObject>();
                 letterObject.assistiveOutputType = AssistiveOutput.OutputType.Speak;

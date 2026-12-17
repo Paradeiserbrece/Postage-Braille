@@ -30,9 +30,9 @@ namespace Braille
 
         public enum OutputType
         {
-            Braille,
+            Both,
             Speak,
-            Both
+            Braille,
         }
 
         private void Awake()
@@ -82,7 +82,7 @@ namespace Braille
         /// <param name="text"></param>
         public void OnDefaultOutput(string text)
         {
-            Output(text);
+            Output(text, SettingsManager.Settings.StandardOutputType);
         }
 
         // <summary>
@@ -90,7 +90,7 @@ namespace Braille
         // </summary>
         // <param name="text">The text to output.</param>
         // <param name="type">If the text is supposed to be output in speech, in braille, or both.</param>
-        public void Output(string text, OutputType type = OutputType.Both)
+        public void Output(string text, OutputType type)
         {
             visualOutputText.text = "";
             Debug.Log("Tolk Output (" + type + "): " + text);
