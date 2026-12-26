@@ -36,7 +36,8 @@ namespace Tutorial
 
         public static string SecondAnswerFocus()
         {
-            outputText = "Das ist die Zweite Antwort. Mit der Enter-Taste kannst du die Antwort bestätigen. Probier es gleich mal aus!";
+            outputText =
+                "Das ist die Zweite Antwort. Mit der Enter-Taste kannst du die Antwort bestätigen. Probier es gleich mal aus!";
             Output(outputText);
             return outputText;
         }
@@ -83,7 +84,7 @@ namespace Tutorial
         public static string FirstPackageBackButtonOutput()
         {
             outputText =
-                "Auf diesem Bildschirm kannst du die Einheiten auswählen. Am anfang ist der Zurück Knopf ausgewählt. Mit den Pfeiltasten kannst du im Menü navigieren. Navigiere zum nächsten Knopf mit Pfeiltaste rechts.";
+                "Auf diesem Bildschirm kannst du die Einheiten auswählen. Am Anfang ist der Zurück Knopf ausgewählt. Mit den Pfeiltasten kannst du im Menü navigieren. Navigiere zum nächsten Knopf mit Pfeiltaste rechts.";
             Output(outputText);
             return outputText;
         }
@@ -95,7 +96,6 @@ namespace Tutorial
             Output(outputText);
             return outputText;
         }
-
 
         public static string FirstDeleteButtonOutput()
         {
@@ -137,7 +137,8 @@ namespace Tutorial
 
         public static string SecondSelectedUnitOutput()
         {
-            outputText = "Das ist die ausgewählte Einheit. In der Einführung gibt es nur Einheit eins.";
+            outputText =
+                "Das ist die ausgewählte Einheit. In der Einführung gibt es nur Einheit eins.";
             Output(outputText);
             return outputText;
         }
