@@ -84,8 +84,11 @@ namespace IO
             
             foreach (InputAction inputAction in actionMap)
             {
-                var button = _inputActionsPanel.AddButton(inputAction, RebindAction);
-                buttons.Add(button);
+                if (inputAction.bindings.Count > 0)
+                {
+                    var button = _inputActionsPanel.AddButton(inputAction, RebindAction);
+                    buttons.Add(button);
+                }
             }
             if (_actionLayerIndex >= 0) SceneControl.Instance.settingsUI.RemoveLayer(_actionLayerIndex);
             _actionLayer = new UILayer("ActionLayer", buttons);
