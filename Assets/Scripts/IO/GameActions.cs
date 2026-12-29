@@ -354,8 +354,19 @@ namespace IO
             ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""d4299620-add1-469b-9285-ac488a1f6271"",
-                    ""path"": ""<Keyboard>/f2"",
+                    ""id"": ""2ed05a61-f34a-4e8c-95d0-f8cf413ebf17"",
+                    ""path"": ""<Keyboard>/f5"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Schriftgröße erhöhen"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""6eb5416b-acee-4872-b081-ca55fad0d1c1"",
+                    ""path"": ""<Keyboard>/f6"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -365,8 +376,8 @@ namespace IO
                 },
                 {
                     ""name"": """",
-                    ""id"": ""4e80fcbf-eba0-4e97-89ae-3fa4dd4913e3"",
-                    ""path"": ""<Keyboard>/f3"",
+                    ""id"": ""fed2b81f-04b6-4478-ae69-f8fd3a88a4de"",
+                    ""path"": ""<Keyboard>/f7"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -376,8 +387,8 @@ namespace IO
                 },
                 {
                     ""name"": """",
-                    ""id"": ""5c355cb8-f562-4038-8ab0-086764c1de0f"",
-                    ""path"": ""<Keyboard>/f4"",
+                    ""id"": ""d351449a-940a-4249-8f6a-d6c466e76515"",
+                    ""path"": ""<Keyboard>/f8"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -387,8 +398,8 @@ namespace IO
                 },
                 {
                     ""name"": """",
-                    ""id"": ""54252759-55a2-45f6-b136-5f8845eb3ac2"",
-                    ""path"": ""<Keyboard>/f5"",
+                    ""id"": ""b3a3e1b8-f276-4abb-8af5-47d64e2f2614"",
+                    ""path"": ""<Keyboard>/f9"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -398,8 +409,8 @@ namespace IO
                 },
                 {
                     ""name"": """",
-                    ""id"": ""d921329a-f97c-4829-9812-63ffb356afe0"",
-                    ""path"": ""<Keyboard>/f6"",
+                    ""id"": ""d77c0b23-294e-498b-967a-ae00ad111855"",
+                    ""path"": ""<Keyboard>/f10"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -409,8 +420,8 @@ namespace IO
                 },
                 {
                     ""name"": """",
-                    ""id"": ""08762b66-009a-4473-9546-d06d4cb6c1ad"",
-                    ""path"": ""<Keyboard>/f7"",
+                    ""id"": ""c02ff302-7b6a-4b2a-8fa4-8a0099adb037"",
+                    ""path"": ""<Keyboard>/f11"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -420,8 +431,8 @@ namespace IO
                 },
                 {
                     ""name"": """",
-                    ""id"": ""a0fa835e-d05a-41b1-b99a-48dcabaf0336"",
-                    ""path"": ""<Keyboard>/f8"",
+                    ""id"": ""70dcc9f8-43c0-4e7e-b996-f2c1d4fe829e"",
+                    ""path"": ""<Keyboard>/f12"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
